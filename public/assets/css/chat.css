@@ -1,0 +1,11 @@
+html, body {
+  margin: 0;
+  background: transparent;
+}
+
+.msg {
+  background: rgba(0,0,0,.6);
+  border-radius: 12px;
+  padding: 8px 12px;
+  animation: fadeIn .25s ease;
+}

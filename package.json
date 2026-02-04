@@ -1,0 +1,22 @@
+{
+  "name": "Chat",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "nuxt": "^4.3.0",
+    "tmi.js": "^1.8.5",
+    "vue": "^3.5.27",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@types/tmi.js": "^1.8.6"
+  }
+}
