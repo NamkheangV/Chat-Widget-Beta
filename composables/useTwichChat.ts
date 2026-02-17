@@ -5,7 +5,7 @@ export const useTwitchChat = () => {
 
   onMounted(() => {
     const client = new tmi.Client({
-      channels: ['YOUR_CHANNEL']
+      channels: ['ReienOkami']
     })
 
     client.connect()

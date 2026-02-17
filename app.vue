@@ -3,5 +3,5 @@
 </template>
 
 <style>
-@import '~/public/assets/css/chat.css';
+@import '~/assets/css/chat.css';
 </style>
